@@ -30,7 +30,7 @@ export default function Navbar() {
               href="#equipo"
               className="transition-colors hover:text-foreground"
             >
-              Equipo
+              Equipo de prueba
             </a>
           </li>
         </ul>
